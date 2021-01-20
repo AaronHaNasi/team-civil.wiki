@@ -4,7 +4,10 @@
 Started development journal.
 Watched videos, read syllabus, schedule, and course info document.
 
-## 01/18/21 
+## 01/18/21 (1 hours)
+Researched into web scraping for article script. 
 
+## 01/20/21 (0.5 hours)
+Met with client and team for the first time. 
 
-## Total 1.5 Hours 
+## Total 3 Hours 
