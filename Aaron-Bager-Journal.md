@@ -14,4 +14,4 @@ Met with client and team for the first time.
 Filled out Photo Release Form
 Zoom meeting with team 
 
-## Total 3 Hours 
+## Total 4.25 Hours 
