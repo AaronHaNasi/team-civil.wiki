@@ -10,4 +10,8 @@ Researched into web scraping for article script.
 ## 01/20/21 (0.5 hours)
 Met with client and team for the first time. 
 
+## 01/22/21 (1.25 hours)
+Filled out Photo Release Form
+Zoom meeting with team 
+
 ## Total 3 Hours 
