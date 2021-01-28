@@ -1,1 +1,0 @@
-Various Deliverables for the project
