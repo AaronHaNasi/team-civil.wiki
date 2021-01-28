@@ -14,4 +14,9 @@ Met with client and team for the first time.
 Filled out Photo Release Form
 Zoom meeting with team 
 
-## Total 4.25 Hours 
+## 01/27/21 ( 1 hours )
+
+Reached out to client and previous team for additional info.
+Started work on prospectus
+
+## Total 5.25 Hours 
