@@ -16,7 +16,7 @@
 
 ## Background
 
-
+Last semester, a team built a web application that was an interactive map that displays civil discourse in each country around the world. This semester, our team, a new team, is updating features and providing a more complete app before launch at the end of this semester. The purpose of this project is to spark discourse and conversation around concepts such as journalism and freedom of speech. 
 
 ## Description of Intended Features/Backlog
 
