@@ -18,6 +18,8 @@
 
 **Nicholas Sheehan**: Nicholas will be focusing on learning how to script using python, while also improving his web development skills using databases and general scripting.
 
+**Mohamad Tiba**: Mohamad will be focusing on learning and teaching himself JavaScript and web development to help give the project a more friendly user experience. Mohamad will also use this time to experiment with possible machine learning to scrap articles from the internet. 
+
 # Project Description
 
 ## Background
