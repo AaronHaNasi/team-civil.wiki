@@ -6,11 +6,15 @@
 
 **Stephen Kiser**: Stephen is a CS Major with a minor in Mathematics. Stephen has interned and worked on a contract basis with Amway since 2018, heavily focused on a variety of Cloud projects (specifically AWS), and has verbally accepted a job offer to work full time upon graduation. Aside from Amway, Stephen also heavily uses AWS  and their .NET SDK for Game Development in Unity. Stephen's primary languages are C#, Python, Java, C, as well as non-scripting languages such as YAML and Groovy. Stephen has minimal knowledge of JavaScript and HTML, primarily sourced from self-teaching and hosting a static site in an AWS S3 Bucket.
 
+**Nicholas Sheehan**: Nicholas is a CS Major. Nicholas is proficient with JavaScript, HTML, Java, and CSS for web development. Nicholas also has experience creating and using databases with SQL and Firebase. Nicholas has little experience with python.
+
 ## Anticipation of Growth Areas
 
 **Aaron Bager**: Aaron, as previously mentioned, has a passing understanding of JavaScript and some web development. Aaron hopes to gain a stronger understanding of web development that will result in becoming more well-rounded. Aaron also while having experimented with cloud services, is hoping to gain a better appreciation and understanding of cloud deployment on a real project. While Aaron has used Python extensively and it is one of his preferred languages, he is excited to use it in web scraping, an application that he has never used Python for.
 
 **Stephen Kiser**: Like many other members of the team, Stephen will be crash course learning much of web development, and is hoping to advance his knowledge of integrating AWS services within that web development.
+
+**Nicholas Sheehan**: Nicholas will be focusing on learning how to script using python, while also improving his web development skills using databases and general scripting.
 
 # Project Description
 
