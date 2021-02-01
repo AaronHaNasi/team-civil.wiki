@@ -8,6 +8,8 @@
 
 **Nicholas Sheehan**: Nicholas is a CS Major. Nicholas is proficient with JavaScript, HTML, Java, and CSS for web development. Nicholas also has experience creating and using databases with SQL and Firebase. Nicholas has little experience with python.
 
+**Mohamad Tiba** Mohamad is a Computer Information Systems major with a minor in Mathematics. Mohamad has knowledge in Java, C, and Python, which he mainly uses to experiment with reinforcement learning. Mohamad also has some knowledge but little experience with HTML, JavaScript, and CSS for web development. 
+
 ## Anticipation of Growth Areas
 
 **Aaron Bager**: Aaron, as previously mentioned, has a passing understanding of JavaScript and some web development. Aaron hopes to gain a stronger understanding of web development that will result in becoming more well-rounded. Aaron also while having experimented with cloud services, is hoping to gain a better appreciation and understanding of cloud deployment on a real project. While Aaron has used Python extensively and it is one of his preferred languages, he is excited to use it in web scraping, an application that he has never used Python for.
