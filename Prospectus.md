@@ -60,8 +60,14 @@ While almost all the aspects of the ACM Code of Ethics and Professional Conduct 
 
 **1.4 Be fair and take action not to discriminate.** 
 
+**1.5 Respect the work required to produce new ideas, inventions, creative works, and computing artifacts.**
+
+**2.1 Strive to achieve high quality in both the processes and products of professional work.**
+
+**2.3 Know and respect existing rules pertaining to professional work.**
+
 **3.1 Ensure that the public good is the central concern during all professional computing work** 
 
-**3.7 Recognize and take special care of systems that become integrated into teh infrastructure of society**
+**3.7 Recognize and take special care of systems that become integrated into the infrastructure of society**
 
 
