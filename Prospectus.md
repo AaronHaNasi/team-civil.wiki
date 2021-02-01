@@ -16,6 +16,8 @@
 
 ## Background
 
+
+
 ## Description of Intended Features/Backlog
 
 1. Scraping articles pertaining to free speech in each country and display list of articles on each country about page.
@@ -30,4 +32,22 @@
 
 ## Anticipated Platform / Tooling
 
-# Relevant Ethical Principles  
+1. Python webscraping utilities such as 
+2. Continued use of react.js 
+3. Continued use of mongodb for database functionality
+4. Official APIs from census.gov to pull in population data about different countries. 
+
+# Relevant Ethical Principles 
+
+While almost all the aspects of the ACM Code of Ethics and Professional Conduct will play a role in this project, the following are some points to be highlighted in particular: 
+
+ 
+**1.1. Contribute to society and to human well-being, acknowledging that all people are stakeholders in computing.** 
+
+**1.3 Be honest and trustworthy**
+
+**1.4 Be fair and take action not to discriminate.** 
+
+**3.1 Ensure that the public good is the central concern during all professional computing work** 
+
+**3.2 
