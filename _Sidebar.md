@@ -1,1 +1,5 @@
-Sidebar
+# Deliverables
+* [Prospectus](https://github.com/AaronHaNasi/team-civil/wiki/Prospectus)
+# Journals 
+* [Aaron Bager Journal](https://github.com/AaronHaNasi/team-civil/wiki/Aaron-Bager-Journal)
+* [Stephen Kiser Journal](https://github.com/AaronHaNasi/team-civil/wiki/Stephen-Kiser-Journal)
