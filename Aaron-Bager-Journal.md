@@ -23,8 +23,9 @@ Started work on prospectus
 
 More work on prospectus 
 
-## 02/01/21 ( 0.5 hours )
+## 02/01/21 ( 0.75 hours )
  
 Finalizing prospectus 
+Organizing wiki 
 
-## Total 6 Hours 
+## Total 6.25 Hours 
