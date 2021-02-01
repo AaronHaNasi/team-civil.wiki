@@ -19,4 +19,12 @@ Zoom meeting with team
 Reached out to client and previous team for additional info.
 Started work on prospectus
 
-## Total 5.25 Hours 
+## 01/31/21 ( 0.25 hours)
+
+More work on prospectus 
+
+## 02/01/21 ( 0.5 hours )
+ 
+Finalizing prospectus 
+
+## Total 6 Hours 

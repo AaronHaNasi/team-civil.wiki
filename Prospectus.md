@@ -32,10 +32,14 @@
 
 ## Anticipated Platform / Tooling
 
-1. Python webscraping utilities such as 
+1. Python webscraping utilities.
+2. Tool that allows for interfacing with RSS feeds. 
 2. Continued use of react.js 
 3. Continued use of mongodb for database functionality
-4. Official APIs from census.gov to pull in population data about different countries. 
+4. Possible use of other sql or database options
+4. APIs to pull in data such as population data. 
+5. Cloud service; either continued use of Heroku or switching to a different one. 
+6. Continued use of expressjs
 
 # Relevant Ethical Principles 
 
@@ -50,4 +54,6 @@ While almost all the aspects of the ACM Code of Ethics and Professional Conduct 
 
 **3.1 Ensure that the public good is the central concern during all professional computing work** 
 
-**3.2 
+**3.7 Recognize and take special care of systems that become integrated into teh infrastructure of society**
+
+
