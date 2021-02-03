@@ -12,7 +12,9 @@ Zoom meeting with team
 ## Week 1 Total - 3 Hours 
 
 
+
 ***
+
 
 
 ## 01/27/21 (3 Hours) 
@@ -26,11 +28,15 @@ Filled out my section on the Prospectus
 
 ## Week 2 Total - 4.5 Hours 
 
+
 ***
+
 
 ## 02/03/21 (0.5 Hours) 
 Met with Professor Engelsma to go over Prospectus
 
 ## Week 3 Total - 0.5 Hours 
 
+
 ***
+
