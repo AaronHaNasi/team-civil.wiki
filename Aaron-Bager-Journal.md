@@ -28,4 +28,15 @@ More work on prospectus
 Finalizing prospectus 
 Organizing wiki 
 
-## Total 6.25 Hours 
+## 02/03/21 ( 0.5 hours )
+Prospectus Meeting
+
+## 02/04/21 ( 4 hours )
+Looking into APIs for news article gathering
+looking into WCAG 2.0, and Grand Valley State University Policies on website accessability
+looking into population APIs; settled on census.gov
+browsing code 
+Researching prices of heroku vs amazon AWS
+Writing up itinerary for meeting with client 
+
+## Total 10.75 Hours 
