@@ -54,4 +54,4 @@ Looking into news article back ends
 
 Experimented with census.gov api, managed to write small script for proof of concept 
 
-## Total 12.00 Hours 
+## Total 15.00 Hours 
