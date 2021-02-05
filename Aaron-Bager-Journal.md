@@ -44,12 +44,14 @@ Researching prices of heroku vs amazon AWS
 
 Writing up itinerary for meeting with client 
 
-## 02/05/21 ( 1.25 Hours )
+## 02/05/21 ( 3.25 Hours )
 
 Meeting with client.
 
 Emailed previous team to check on access of resources.
 
 Looking into news article back ends 
+
+Experimented with census.gov api, managed to write small script for proof of concept 
 
 ## Total 12.00 Hours 
