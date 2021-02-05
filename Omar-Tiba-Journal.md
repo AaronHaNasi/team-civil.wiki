@@ -30,7 +30,7 @@ Will need to find or make our own dataset.
 
 Began downloading necessary packages.
  
-##02/05/2021 (1 hour)
+## 02/05/2021 (1 hour)
 Second meeting with client. Discussed implementing WCAG guidelines to the website, as well as roads to go down for web scraping.
 
-##Total 8.75 hours
+## Total 8.75 hours
