@@ -32,11 +32,18 @@ Organizing wiki
 Prospectus Meeting
 
 ## 02/04/21 ( 4 hours )
-Looking into APIs for news article gathering
-looking into WCAG 2.0, and Grand Valley State University Policies on website accessability
-looking into population APIs; settled on census.gov
+Looking into APIs for news article gathering; bing news search, newsapi, usearch, media stack, possibly using a single source for articles. 
+
+looking into WCAG 2.0, and Grand Valley State University Policies on 
+
+website accessibility
+
+looking into population APIs; settled on census.gov, got API key 
+
 browsing code 
+
 Researching prices of heroku vs amazon AWS
+
 Writing up itinerary for meeting with client 
 
 ## Total 10.75 Hours 
