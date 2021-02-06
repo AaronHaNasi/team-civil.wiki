@@ -54,4 +54,8 @@ Looking into news article back ends
 
 Experimented with census.gov api, managed to write small script for proof of concept 
 
+## 02/06/21
+
+Researched into pulling requests from New York Times, discovered New York Times Article Search API 
+
 ## Total 15.00 Hours 
