@@ -56,6 +56,8 @@ Experimented with census.gov api, managed to write small script for proof of con
 
 ## 02/06/21
 
-Researched into pulling requests from New York Times, discovered New York Times Article Search API 
+Researched into pulling requests from New York Times, discovered New York Times Article Search API
+
+Worked with Josh to get into Heroku app 
 
 ## Total 15.00 Hours 
