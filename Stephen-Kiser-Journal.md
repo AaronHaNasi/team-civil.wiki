@@ -39,7 +39,10 @@ Met with Professor Engelsma to go over Prospectus
 Met with Sponsor for bi-weekly touch base, got action items for each party defined.
 Got pricing estimates in AWS for DynamoDB Table (less than $3 month even at expected peak usage)
 
-## Week 3 Total - 2.5 Hours 
+## 02/06/21 (2 Hours) 
+Went over News Scraping APIs and methodology with team
+
+## Week 3 Total - 4.5 Hours 
 
 
 ***
